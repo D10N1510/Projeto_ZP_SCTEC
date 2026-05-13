@@ -1,0 +1,7 @@
+
+
+
+Tecnologias
+pandas
+openpyxl
+numpy
